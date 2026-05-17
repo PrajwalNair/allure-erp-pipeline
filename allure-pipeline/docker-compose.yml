@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  erp-pipeline:
+    build: .
+    container_name: allure-erp-pipeline
+    environment:
+      - ERP_BASE_URL=https://allurecommerce-erp.onrender.com
+      - PRODUCTS_CSV=data/allure_products_RAW.csv
+      - ORDERS_CSV=data/allure_orders_RAW.csv
+      - MOCK_AUTH=true   
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output

@@ -1,0 +1,92 @@
+record_type,row_reference,error_reason,timestamp
+"PRODUCT","row=1 sku=KURTA-BLU-M","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:17:13.484727644Z"
+"PRODUCT","row=2 sku=SAREE-SILK-R","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:17:28.707665370Z"
+"PRODUCT","row=3 sku=KURTA-BLU-M","Duplicate SKU in source file — second occurrence skipped","2026-05-17T09:17:28.710353918Z"
+"PRODUCT","row=4 sku=DUPATTA-RED","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:17:43.696129340Z"
+"PRODUCT","row=5 sku=PALAZZO-WHT","Negative inventory (-5) corrected to 0","2026-05-17T09:17:43.733567726Z"
+"PRODUCT","row=5 sku=PALAZZO-WHT","image_url uses http:// (not https://) — omitted","2026-05-17T09:17:43.742723776Z"
+"PRODUCT","row=5 sku=PALAZZO-WHT","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:17:58.661993491Z"
+"PRODUCT","row=6 sku=SHERWANI-BLK","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:18:13.625151315Z"
+"PRODUCT","row=7 sku=ANARKALI-PNK","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:18:28.574201755Z"
+"PRODUCT","row=8 sku=LEHENGA-MRN","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:18:43.499381109Z"
+"PRODUCT","row=9 sku=BLOUSE-GLD","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:18:58.439173877Z"
+"PRODUCT","row=10 sku=STOLE-PASH","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:19:13.415557444Z"
+"PRODUCT","row=11 sku=KURTA-GRN-L","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:19:28.387738904Z"
+"PRODUCT","row=12 sku=SAREE-COT-B","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:19:43.714815586Z"
+"PRODUCT","row=13 sku=GIFTCARD-500","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:19:58.660489676Z"
+"PRODUCT","row=14 sku=LEHENGA-GLD","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:20:13.688920524Z"
+"PRODUCT","row=15 sku=SHERWANI-WHT","Status is 'archived' — not pushed to ERP","2026-05-17T09:20:13.693592417Z"
+"PRODUCT","row=16 sku=LEHENGA-ROYAL","compare_at_price < price — compare_at_price dropped","2026-05-17T09:20:13.698290408Z"
+"PRODUCT","row=16 sku=LEHENGA-ROYAL","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:20:28.617845212Z"
+"PRODUCT","row=17 sku=JEWELRY-SET-A","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:20:43.575215274Z"
+"PRODUCT","row=18 sku=KURTA-GRN-M","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:20:59.134063667Z"
+"PRODUCT","row=19 sku=ANARKALI-BLU","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:21:14.087269073Z"
+"PRODUCT","row=20 sku=DUPATTA-GLD","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:21:29.013052931Z"
+"CUSTOMER","email=arjun.mehta@gmail.com | row=1 order=5001823741234","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:21:44.447073961Z"
+"ORDER","row=1 order=5001823741234","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:21:59.402155723Z"
+"CUSTOMER","email=priya.sharma@yahoo.com | row=2 order=5001823741235","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:22:14.405835139Z"
+"ORDER","row=2 order=5001823741235","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:22:29.373753674Z"
+"CUSTOMER","email=rahul.verma@outlook.com | row=3 order=5001823741236","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:22:44.789305060Z"
+"ORDER","row=3 order=5001823741236","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:22:59.720107354Z"
+"CUSTOMER","email=deepa.nair@gmail.com | row=4 order=5001823741237","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:23:14.699557913Z"
+"ORDER","row=4 order=5001823741237","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:23:29.688233815Z"
+"ORDER","row=5 order=5001823741234","Duplicate order_id in source file — second occurrence skipped","2026-05-17T09:23:29.697977775Z"
+"CUSTOMER","email=kavya.iyer@gmail.com | row=6 order=5001823741238","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:23:44.622937119Z"
+"ORDER","row=6 order=5001823741238","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:23:59.567977855Z"
+"ORDER","row=7 order=5001823741239","Invalid or missing customer email: ''","2026-05-17T09:23:59.573186867Z"
+"ORDER","row=8 order=5001823741240","null SKU removed from order #1007 — 1 item(s) dropped","2026-05-17T09:23:59.585644957Z"
+"CUSTOMER","email=sneha.kulk@gmail.com | row=8 order=5001823741240","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:24:14.506736528Z"
+"ORDER","row=8 order=5001823741240","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:24:29.446026279Z"
+"ORDER","row=9 order=5001823741241","Payment status is 'refunded' — not pushed to ERP per client requirement","2026-05-17T09:24:29.459306222Z"
+"ORDER","row=10 order=5001823741242","Invalid or missing customer email: 'fatima.khan@'","2026-05-17T09:24:29.472071536Z"
+"CUSTOMER","email=arun.patel@gmail.com | row=11 order=5001823741243","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:24:44.578053959Z"
+"ORDER","row=11 order=5001823741243","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:24:59.591575101Z"
+"CUSTOMER","email=meera.joshi@gmail.com | row=12 order=5001823741244","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:25:14.607325870Z"
+"ORDER","row=12 order=5001823741244","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:25:29.620460554Z"
+"ORDER","row=13 order=5001823741245","Test order detected (customer=Unknown or note contains 'test order') — skipped","2026-05-17T09:25:29.634376279Z"
+"CUSTOMER","email=ritu.agarwal@gmail.com | row=14 order=5001823741246","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:25:44.576834320Z"
+"ORDER","row=14 order=5001823741246","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:25:59.489193711Z"
+"CUSTOMER","email=sanjay.gupta@gmail.com | row=15 order=5001823741247","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:26:14.473452833Z"
+"ORDER","row=15 order=5001823741247","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:26:29.393506597Z"
+"CUSTOMER","email=anita.d@gmail.com | row=16 order=5001823741248","Customer lookup/create exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:26:44.370592814Z"
+"ORDER","row=16 order=5001823741248","Exception: Unrecognized token 'Not': was expecting (JSON String; Number; Array; Object or token 'null'; 'true' or 'false')
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1; column: 4]","2026-05-17T09:26:59.348113787Z"
